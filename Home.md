@@ -1,18 +1,18 @@
 ## Game Design
 ### Objective
-The goal of this game is to expand the knowledge of young children (early elementary school aged children) in the areas of science, technology, engineering, and mathematics through a series of four mini games.
+The objective of this game is to expand the knowledge of early elementary school aged children in the areas of science, technology, engineering, and mathematics through a series of four mini games.
 
 ### Gameplay Mechanics
-The science mini game will allow the user to combine different chemicals and watch a chemical reaction form on their screen. The technology mini game will allow the user to translate simply sentences into binary, teaching the user the basics of code. The engineering mini game will challenge the user by generating a random circuit diagram and asking the user to make a light bulb light up by connecting wires to sources of energy and batteries. The math mini game will improve the knowledge of the user in math by giving him/her random flashcards that are math based.
+This game is a single player based game. The science mini game will allow the user to combine different chemicals and watch a chemical reaction occur on their screen. The technology mini game will allow the user to translate English language sentences, words, phrases, or numbers into binary through the use of a translator. The engineering mini game will challenge the user by generating a random circuit diagram and asking the user to make a light bulb light up by connecting wires to sources of energy and batteries. The math mini game will improve the knowledge of the user in math by giving him/her random flashcards that are math based.
 
 ### Level Design
-There are four key components of this game. One for science, one for technology, one for engineering, and one for math. Each of these mini games will be set up differently. The science mini game will have different "levels" when it changes its set of beakers/flasks to a new set. The technology game will not have different levels. The engineering game will have different "levels" when it randomly generates a new circuit for the user to solve. The math game will have different levels when it creates new flashcards for the user.
+There are four key components of this game, each with some sort of level within them. There is an individual section for each aspect of STEM; one section for science, one section for technology, one for engineering, and one for math. Each of these mini games will be set up differently. The science mini game will have different "levels" when it changes its set of beakers/flasks to a new set. The technology game will not have different levels. The engineering game will have different levels when it randomly generates a new circuit for the user to solve. The math game will have different levels when it creates new flashcards for the user. Note: These levels are randomly generated and have nothing to do with an increase in difficulty(for time's sake).
 
 ## Technical
 ### Scenes
 * Main Menu - popup with characters and name of game
 * STEM select - this is where the user selects which mini game they would like to play
-* Gameplay - gameplay of science, technology, engineering, or math
+* Gameplay - gameplay scene of science, technology, engineering, and math
 
 ### Controls/Input
 * Science
@@ -27,11 +27,10 @@ There are four key components of this game. One for science, one for technology,
   * Press flashcard to see its answer
   * Swipe flashcard up to change to a new flashcard
 
-
 ### Classes/CCBs
 * Scenes
   * Main Menu
-  * STEM select
+  * STEM select menu
   * Science Gameplay
   * Technology Gameplay
   * Engineering Gameplay
@@ -78,11 +77,11 @@ There are four key components of this game. One for science, one for technology,
 * Create foam for the beakers in the science scene 
 * Create stars in other scenes for correctly finishing mini games
 * Work on particle effects
-* Add cute sounds!
-* Add speech bubble instructions from characters
-* Ship to app store!
+* Add sounds
+* Add speech bubble instructions from characters - very simple (ex: "Make the light bulb light up!")
+
 
 ### Week 6 (8/11 - 8/15/2014) - _finishing the polish_
 * Screenshots
 * Write game description for App store
-* Play around with Apportable to see if Android release is feasible
+* Ship to App store
