@@ -1,31 +1,34 @@
 ## Game Design
 ### Objective
-Collect all the bacon in each level. Levels should feature a single puzzle and focus on of reflex based challenges. This rule might be broken in early levels while the controls are being taught.
+The goal of this game is to expand the knowledge of a young child (early elementary school aged child) in the areas of science, technology, engineering, and mathematics through a series of four mini games.
 
 ### Gameplay Mechanics
-The game uses normal platformer physics. A player can move, jump and climb. Enemies are killed by jumping on top of them. The world contains the player, enemies, platforms, and objects (e.g. bacon, keys, gates).
-
-The player can rewind time (all the way to the start of the level). In early levels rewind can be used to undo mistakes. In later levels the game will introduce objects that are do not rewind. An example of this would be a key at the bottom of a pit the player cannot jump out of. The play jumps down to retrieve the key and then rewinds time -- the key will come back to the top of the pit with the player. This will allow for more variation in level creation.
+The science mini game will allow the user to combine different chemicals and watch a chemical reaction form on their screen. The technology mini game will allow the user to translate simply sentences into binary, teaching the user the basics of code. The engineering mini game will challenge the user by generating a random circuit diagram and asking the user to make a light bulb light up by connecting wires to sources of energy and batteries. The math mini game will improve the knowledge of the user in math by giving him/her random flashcards that are math based.
 
 ### Level Design
-Levels should be focused around a single puzzle that either introduces a new mechanic, tests the players recall of an old mechanic, or combines mechanics to create a more challenging experience.
-
-Since the controls rely on swipes and not a joystick like normal platformers, levels should be laid out horizontally. Levels should not force a player to backtrack. It is best to design levels so the player can flow through them without having to repeatedly stop.
+There are four key components of this game. One for science, one for technology, one for engineering, and one for math. 
 
 
 ## Technical
 ### Scenes
-* Main Menu (needs continue button to avoid level select when possible)
-* Level Select
-* Gameplay
+* Main Menu - popup with characters and name of game
+* STEM select - this is where the user selects which mini game they would like to play
+* Gameplay - gameplay of science, technology, engineering, or math
 
 ### Controls/Input
-* Swipe based controls
-  * Swipe left/right to move left/right
-  * Swipe up to jump
-  * Tap to cancel movement
-  * When near ladder, swipe up/down to climb
-  * Tap and hold to rewind time
+* Science
+  * Press and hold finger on screen to drag beakers/flasks
+  * Restart button to generate a random set of beakers/flasks
+* Technology
+  * 
+  * 
+* Engineering
+  * Drag finger across screen to create a wire
+  * Connect wire to different batteries, power sources, amp meter, voltmeter, etc.
+* Math
+  * Press flashcard to see its answer
+  * Swipe flashcard up to change to a new flashcard
+
 
 ### Classes/CCBs
 * Scenes
