@@ -1,6 +1,6 @@
 ## Game Design
 ### Objective
-The goal of this game is to expand the knowledge of a young child (early elementary school aged child) in the areas of science, technology, engineering, and mathematics through a series of four mini games.
+The goal of this game is to expand the knowledge of young children (early elementary school aged children) in the areas of science, technology, engineering, and mathematics through a series of four mini games.
 
 ### Gameplay Mechanics
 The science mini game will allow the user to combine different chemicals and watch a chemical reaction form on their screen. The technology mini game will allow the user to translate simply sentences into binary, teaching the user the basics of code. The engineering mini game will challenge the user by generating a random circuit diagram and asking the user to make a light bulb light up by connecting wires to sources of energy and batteries. The math mini game will improve the knowledge of the user in math by giving him/her random flashcards that are math based.
