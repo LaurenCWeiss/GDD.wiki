@@ -33,43 +33,48 @@ There are four key components of this game. One for science, one for technology,
 ### Classes/CCBs
 * Scenes
   * Main Menu
-  * Level Select
-  * Gameplay
+  * STEM select
+  * Science Gameplay
+  * Technology Gameplay
+  * Engineering Gameplay
+  * Math Gameplay
+
 * Nodes/Sprites
   * Entity (abstract superclass)
-    * Player
-    * Enemy
+    * Main scientist character
+    * Mini scientist characters (x4)
   * WorldObject (abstract superclass)
-    * Bacon
-    * Keys
-    * Gates
+    * Beakers/Flasks - Science
+    * Binary translator - Technology
+    * Light bulb + batteries + electricity generators - Engineering
+    * Flashcard - Math
 
 
 ## MVP Milestones
-### Week 1 (7/7 - 7/11/2014)
-* Implement platformer physics
-  * Add gravity to all entities/objects
+### Week 1 (7/7 - 7/12/2015)
+* Science Mini Game
+  * Allow chemical reactions 
   * Entity movement
     * Jump
     * Climbing
     * Resolve player/enemy death
 * Control scheme for player
 
-### Week 2 (7/14 - 7/18/2014) - _finishing a playable build_
+### Week 2 (7/13 - 7/19/2015) - _finishing a playable build_
 * Implement keys and gates
 * Rewind implementation -- get started on this ASAP!!
   * Start implementing objects immune to rewind
 
-### Week 3 (7/21 - 7/25/2014)
+### Week 3 (7/20 - 7/26/2015)
 * Finish and polish rewind implementation
 * Level design -- playtest often!!
 * Save user data -- how many bacon collected in each level
 
-### Week 4 (7/28 - 8/1/2014) - _finishing core gameplay_
+### Week 4 (7/27 - 8/2/2015) - _finishing core gameplay_
 * Refine levels -- playtest even more often!!
 * Refine control scheme
 
-### Week 5 (8/4 - 8/8/2014)
+### Week 5 (8/3 - 8/9/2014)
 * Level select scene
 * Determine what other polish is needed
 
