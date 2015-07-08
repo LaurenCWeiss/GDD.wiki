@@ -6,8 +6,7 @@ The goal of this game is to expand the knowledge of a young child (early element
 The science mini game will allow the user to combine different chemicals and watch a chemical reaction form on their screen. The technology mini game will allow the user to translate simply sentences into binary, teaching the user the basics of code. The engineering mini game will challenge the user by generating a random circuit diagram and asking the user to make a light bulb light up by connecting wires to sources of energy and batteries. The math mini game will improve the knowledge of the user in math by giving him/her random flashcards that are math based.
 
 ### Level Design
-There are four key components of this game. One for science, one for technology, one for engineering, and one for math. 
-
+There are four key components of this game. One for science, one for technology, one for engineering, and one for math. Each of these mini games will be set up differently. The science mini game will have different "levels" when it changes its set of beakers/flasks to a new set. The technology game will not have different levels. The engineering game will have different "levels" when it randomly generates a new circuit for the user to solve. The math game will have different levels when it creates new flashcards for the user.
 
 ## Technical
 ### Scenes
@@ -20,8 +19,7 @@ There are four key components of this game. One for science, one for technology,
   * Press and hold finger on screen to drag beakers/flasks
   * Restart button to generate a random set of beakers/flasks
 * Technology
-  * 
-  * 
+  * User presses finger and types what they would like to translate to binary
 * Engineering
   * Drag finger across screen to create a wire
   * Connect wire to different batteries, power sources, amp meter, voltmeter, etc.
@@ -53,34 +51,37 @@ There are four key components of this game. One for science, one for technology,
 ## MVP Milestones
 ### Week 1 (7/7 - 7/12/2015)
 * Science Mini Game
-  * Allow chemical reactions 
-  * Entity movement
-    * Jump
-    * Climbing
-    * Resolve player/enemy death
-* Control scheme for player
+  * Compute chemical reactions 
+  * Beaker movement
+    * Tip animations
+    * Fill empty beaker animations
+
 
 ### Week 2 (7/13 - 7/19/2015) - _finishing a playable build_
-* Implement keys and gates
-* Rewind implementation -- get started on this ASAP!!
-  * Start implementing objects immune to rewind
+* Technology Mini Game
+  * Create a English-binary translator
+  * Create a popup screen of translation when it is finished
 
 ### Week 3 (7/20 - 7/26/2015)
-* Finish and polish rewind implementation
-* Level design -- playtest often!!
-* Save user data -- how many bacon collected in each level
+* Engineering Mini Game
+  * Create random set of placement of batteries and power sources - "levels" (just random don't increase        in difficulty)
+  * Create touch function that allows user to draw a wire from battery to source to light bulb (random        order)
+  * Create a "Good job!" popup when the user successfully makes the light bulb light up
+ 
 
 ### Week 4 (7/27 - 8/2/2015) - _finishing core gameplay_
-* Refine levels -- playtest even more often!!
-* Refine control scheme
+* Math Mini Game 
+  * Create a flashcards class that will randomly generate flashcards to make
 
 ### Week 5 (8/3 - 8/9/2014)
-* Level select scene
-* Determine what other polish is needed
+* Change all sprites to the actual characters I want
+* Create foam for the beakers in the science scene 
+* Create stars in other scenes for correctly finishing mini games
+* Work on particle effects
+* Add cute sounds!
+* Ship to app store!
 
 ### Week 6 (8/11 - 8/15/2014) - _finishing the polish_
-* Work on rewinding particle effects
-* Integrate analytics
 * Screenshots
 * Write game description for App store
 * Play around with Apportable to see if Android release is feasible
