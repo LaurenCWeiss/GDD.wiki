@@ -79,6 +79,7 @@ There are four key components of this game. One for science, one for technology,
 * Create stars in other scenes for correctly finishing mini games
 * Work on particle effects
 * Add cute sounds!
+* Add speech bubble instructions from characters
 * Ship to app store!
 
 ### Week 6 (8/11 - 8/15/2014) - _finishing the polish_
