@@ -1,7 +1,6 @@
 ## Game Design
 ### Objective
-The purpose of this game is to expand the knowledge of early elementary school aged children in the areas of science, technology, engineering, and mathematics through a series of four mini games.
-
+The purpose of this game is to expand the knowledge of early elementary school aged children in chemistry and interest them in STEM related subjects.
 ### Gameplay Mechanics
 This game is a single player based game. The science mini game will allow the user to combine different chemicals and watch a chemical reaction occur on their screen. The technology mini game will allow the user to translate English language sentences, words, phrases, or numbers into binary through the use of a translator. The engineering mini game will challenge the user by generating a random circuit diagram and asking the user to make a light bulb light up by connecting wires to sources of energy and batteries. The math mini game will improve the knowledge of the user in math by giving him/her random flashcards that are math based.
 
